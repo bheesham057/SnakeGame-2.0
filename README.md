@@ -289,6 +289,6 @@ Frontend Developer | JavaScript Enthusiast
 
 Made with ❤️ and JavaScript.
 
-**© 2026 SnakeMania — Neon Arcade**
+**© 2023 SnakeMania — Neon Arcade**
 
 </p>
